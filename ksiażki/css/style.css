@@ -1,0 +1,22 @@
+body{
+    background-color: grey;
+    font-family: Arial, Helvetica, sans-serif
+}
+.obr{
+display: block;
+margin-left: auto;
+margin-right: auto;
+}
+.tytul{
+margin-top: 5px;
+text-align: center;
+font-weight: bold;
+font-size: 100%;
+}
+.autor{
+text-align: center;
+}
+.image-fluid{
+    width: 60%;
+    height: 50%;
+}
